@@ -1,0 +1,7 @@
+For our planet to exist as it does requires 1 thing above all other things - storage.
+
+Let's just use HDDs as a catchall term for now - without HDDs 99% (that's a rough guess) of all human activity stops. If we include volatile storage (RAM, etc) then it all stops instantly.
+
+I'm not going to advocate for the nationalisation of S3, Google Cloud Storage, Azure Blob, Wasabi, B2, OCI, Apple Cloud and the other providers of storage, but I do question why Google Drive, DropBox, One Drive, Apple Cloud (yep, gonna put it in both) and every other data saving service are needed. And I certainly contend that there is no longer any tenable argument that should allow anyone other than the owner of a data to control that data, which definitively means there can be no use of storage for the storing of data which you don't own. AUFS means storage and data are not connected. AUFS means I own my data. AUFS means storage is a commodity and not a service of any kind.
+
+Storage owners are custodians. They're being the most immediate place every entity (8 billion people, any object, every organisation, government, department, civic office, etc, etc) will look for the tools we'll all use to provision our data is only the most obvious of what's instantly created if we choose AUFS.
