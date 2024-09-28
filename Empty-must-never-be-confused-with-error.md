@@ -1,0 +1,6 @@
+I expect I'm stating the obvious but it's too important a thing to leave assumed:
+
+there is nowhere in AUFS where empty in any of its many guises (null, n/a, NaN, "", etc) is considered as error. Put another way, error must be defined.
+
+Empty is the single most valuable value there is. We don't have to care what empty is if it doesn't matter to us but we must never think what empty is doesn't matter. When allowed to be there is no other value in a data which gives more information than empty. Whether it's "", -, null, n/a, NaN or the OE (Original Empty) 'zero', empty is the most ubiquitous and numerous of all datapoints. If we allow for zero then we can understand things which aren't possible to understand without - for example it's now possible to require that a directory tree be empty of data to ensure only directories can be contained in it.
+And strangely enough, it turns out we must assign value to emptiness for scale to be removed. Without zero there's no infinity or something - I'm sure it's basic maths if you're a mathematician - so it's only with nothing we can have the absence of scale needed for AUFS to be....
